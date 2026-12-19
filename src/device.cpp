@@ -50,9 +50,11 @@ std::string sanitize(const std::string& s) {
   return out;
 }
 
+// DDCCI_ERR_BUSY is final: libddcci >= 0.5.0 already waited 5 s for another
+// program's bus lock (and retried a busy adapter) before reporting it.
 bool transient(ddcci_status_t st) {
   return st == DDCCI_ERR_IO || st == DDCCI_ERR_CHECKSUM ||
-         st == DDCCI_ERR_TIMEOUT || st == DDCCI_ERR_BUSY;
+         st == DDCCI_ERR_TIMEOUT;
 }
 
 class DdcDevice : public Device {

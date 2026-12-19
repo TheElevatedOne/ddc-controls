@@ -33,7 +33,7 @@ ninja -C build
 sudo meson install -C build    # /usr/local by default
 ```
 
-Needs [libddcci](https://github.com/TheElevatedOne/libddcci) >= 0.4.0. Pass
+Needs [libddcci](https://github.com/TheElevatedOne/libddcci) >= 0.5.0. Pass
 `-Dstatic_libddcci=true` to link `libddcci.a` instead of the shared library.
 
 DDC/CI needs the `i2c-dev` module and read/write access to `/dev/i2c-*`

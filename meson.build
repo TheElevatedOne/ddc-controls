@@ -1,5 +1,5 @@
 project('ddc-controls', 'cpp',
-  version : '0.1.0',
+  version : '0.1.1',
   license : 'GPL-3.0-or-later',
   license_files : ['LICENSE'],
   meson_version : '>= 1.1.0',
@@ -7,7 +7,7 @@ project('ddc-controls', 'cpp',
 
 cxx = meson.get_compiler('cpp')
 
-libddcci = dependency('libddcci', version : '>= 0.4.0')
+libddcci = dependency('libddcci', version : '>= 0.5.0')
 if get_option('static_libddcci')
   # -lddcci would pick libddcci.so when both exist; name the archive.
   libddcci = declare_dependency(
